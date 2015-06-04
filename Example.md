@@ -1,3 +1,5 @@
+Версия языка 2015-06-04
+
 	MODULE Phonebook ["repo" : "none"]
 		
 		IMPORT Errors, Log := ConsoleLog
