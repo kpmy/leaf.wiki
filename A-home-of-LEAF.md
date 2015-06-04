@@ -8,17 +8,17 @@
 
     CONST
         One  
-        string "Hello, world!"  
-        real 0.1   
-        integer 1945
-        boolean TRUE  
-        trilean NIL
-        char 000AU 
+        string = "Hello, world!"  
+        real = 0.1   
+        integer = 1945
+        boolean = TRUE  
+        trilean = NIL
+        char = 000AU 
         (* возможные кандидаты *)
-        hex 031FH
-        non 0ZW3N
-        tri +-+-T
-        bin 01010B   
+        hex = 031FH
+        non = 0ZW3N
+        tri = +-+-T
+        bin = 01010B   
 
 ## Идентификаторы
 Любые буквы алфавитов или цифры, начинается с буквы. Спецсимволы запрещены. Ключевые слова зарезервированы.
