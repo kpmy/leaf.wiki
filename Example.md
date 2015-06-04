@@ -1,6 +1,6 @@
 	MODULE Phonebook ["repo" : "none"]
 		
-		IMPORT Errors
+		IMPORT Errors, Log := ConsoleLog
 		
 		CONST
 			One*
