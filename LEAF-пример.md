@@ -128,5 +128,5 @@
 		END Init
 		
 	BEGIN
-		Init
+		DO(Init)
 	END Phonebook.
