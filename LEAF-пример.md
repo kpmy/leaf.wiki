@@ -121,7 +121,7 @@
 			i.name := "Moses"
 			i.phone := "223322"
 			i.tags := {One, Three}
-			i(MAP).SET(surname, "Go Down")
+			i(MAP).ITEM(surname, "Go Down")
 			Log.String(i.name + " " + i.surname)
 			i.tags := i.tags + {Two}
 			i.Update;
