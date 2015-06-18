@@ -59,9 +59,3 @@ Cлужебные слова языка:
 	CONST 
 		len = 15
 		count = len // 2
-
-Или множества элементарных значений
-
-	CONST 
-		setConst = {1, 2, 4 .. 8}
-		set3 = {NIL, FALSE, TRUE}
