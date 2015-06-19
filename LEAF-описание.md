@@ -46,14 +46,14 @@ Cлужебные слова языка:
 Блок констант
 
 	CONST
-		boolConst = TRUE
-		strConst = "Hello, World!"
-		intConst = 123
-		triConst = NIL
-		charConst = '4'
-		realConst = 0.123
 		atomConst
-		
+		boolConst = TRUE
+		triConst = NIL
+		intConst = 123
+		realConst = 0.123
+		charConst = '4'
+		strConst = "Hello, World!"
+
 Возможны так же простые выражения
 	
 	CONST 
