@@ -114,7 +114,7 @@ Cлужебные слова языка:
 |**!** |умножение на _i_|наивысший||INTEGER, REAL|COMPLEX|
 |**~**|логическое **НЕ**|наивысший||BOOLEAN, TRILEAN|BOOLEAN, TRILEAN|
 |**+!**|приведение к комплексному числу _i_|высший|INTEGER, REAL|INTEGER, REAL|COMPLEX|
-|**-!**|приведение к комплексному числу_-i_|высший|INTEGER, REAL|INTEGER, REAL|COMPLEX|
+|**-!**|приведение к комплексному числу _-i_|высший|INTEGER, REAL|INTEGER, REAL|COMPLEX|
 |**^** |возведение в степень|высокий|INTEGER, REAL, COMPLEX|INTEGER, REAL, COMPLEX|INTEGER, REAL, COMPLEX|
 |**\***|умножение|выше среднего|INTEGER, REAL, COMPLEX|INTEGER, REAL, COMPLEX|INTEGER, REAL, COMPLEX|
 |**/**|деление|выше среднего|INTEGER, REAL, COMPLEX|INTEGER, REAL, COMPLEX|REAL, COMPLEX|
