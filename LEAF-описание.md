@@ -229,7 +229,7 @@ Cлужебные слова языка:
 
 	PROCEDURE Div
 		VAR i-, j-, k+ INTEGER
-		INFIX k, i, j
+		INFIX k i j
 		PRE j # 0
 		PRE i >= 0
 		POST k >= 0
