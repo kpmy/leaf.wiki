@@ -34,11 +34,12 @@ Cлужебные слова языка:
 	MODULE PROCEDURE CONST VAR BEGIN CLOSE END 
 	IF THEN ELSE WHILE DO ELSIF CHOOSE OF OR REPEAT UNTIL 
 	TRUE FALSE NIL INF
-	INFIX
+	INFIX 
+	IS
 
 Служебные слова системы (список дополняется):
 	 
-	INTEGER REAL BOOLEAN TRILEAN STRING CHAR ATOM COMPLEX
+	INTEGER REAL BOOLEAN TRILEAN STRING CHAR ATOM COMPLEX ANY
 
 ## Комментарии
 
@@ -73,6 +74,7 @@ Cлужебные слова языка:
 * `INTEGER` целое число
 * `REAL` вещественное число
 * `COMPLEX` комплексное число
+* `ANY` любое **значение**
 
 ## Выражения
 
@@ -96,6 +98,8 @@ Cлужебные слова языка:
 Операции сравнения применимы к целочисленным и вещественным операндам, строковым и символьным, атомарным и логическим.  
 
 Операции логического И, ИЛИ, НЕ применимы к операндам типа `BOOLEAN` и `TRILEAN`.
+
+Операция проверки типа IS применима к операнду типа ANY.
 
 Пример операций:
 	
