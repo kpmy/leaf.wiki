@@ -33,9 +33,9 @@ Cлужебные слова языка:
 
 	MODULE PROCEDURE CONST VAR BEGIN CLOSE END 
 	IF THEN ELSE WHILE DO ELSIF CHOOSE OF OR REPEAT UNTIL 
-	TRUE FALSE NIL INF
+	TRUE FALSE NULL INF
 	INFIX 
-	IS
+	IS UNDEF
 
 Служебные слова системы (список дополняется):
 	 
