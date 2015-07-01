@@ -36,11 +36,11 @@ Cлужебные слова языка:
 	IF THEN ELSE WHILE DO ELSIF CHOOSE OF OR REPEAT UNTIL 
 	TRUE FALSE NULL INF
 	INFIX 
-	IS UNDEF
+	IS UNDEF IN
 
 Служебные слова системы (список дополняется):
 	 
-	INTEGER REAL BOOLEAN TRILEAN STRING CHAR ATOM COMPLEX ANY
+	INTEGER REAL BOOLEAN TRILEAN STRING CHAR ATOM COMPLEX ANY LIST SET 
 
 ## Комментарии
 
@@ -77,6 +77,7 @@ Cлужебные слова языка:
 * `COMPLEX` комплексное число
 * `ANY` любое **значение**
 * `LIST` динамический массив значений типа `ANY` 
+* `SET` множество уникальных значений
 
 ## Выражения
 
