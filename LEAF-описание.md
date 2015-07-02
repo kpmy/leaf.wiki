@@ -30,18 +30,18 @@
 * `,` разделитель перечисления
 * `:`, `<-`, `->` модификаторы параметров процедуры
 * `.` "короткий" селектор
-* 
+* `$` разыменование указателя
+
 Cлужебные слова языка:
 
-	MODULE PROCEDURE CONST VAR BEGIN CLOSE END 
+	MODULE PROCEDURE CONST VAR BEGIN CLOSE END INFIX 
 	IF THEN ELSE WHILE DO ELSIF CHOOSE OF OR REPEAT UNTIL 
 	TRUE FALSE NULL INF
-	INFIX 
-	IS UNDEF IN
+	IS UNDEF IN NIL
 
 Служебные слова системы (список дополняется):
 	 
-	INTEGER REAL BOOLEAN TRILEAN STRING CHAR ATOM COMPLEX ANY LIST SET 
+	INTEGER REAL BOOLEAN TRILEAN STRING CHAR ATOM COMPLEX ANY LIST SET MAP PTR
 
 ## Комментарии
 
@@ -80,6 +80,7 @@ Cлужебные слова языка:
 * `LIST` динамический массив значений типа `ANY` 
 * `SET` множество уникальных значений
 * `MAP` ассоциативный массив
+* `PTR` указатель на значение типа `ANY`
 
 Подробная информация о типах [здесь](https://github.com/kpmy/leaf/wiki/LEAF-%D0%B2%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%82%D0%B8%D0%BF%D1%8B).
 ## Выражения
