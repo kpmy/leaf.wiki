@@ -23,4 +23,4 @@
 |**>**|больше|низкий|INTEGER, REAL, COMPLEX, CHAR, STRING|INTEGER, REAL, COMPLEX, CHAR, STRING|BOOLEAN|
 |**=>**|больше или равно|низкий|INTEGER, REAL, COMPLEX, CHAR, STRING|INTEGER, REAL, COMPLEX, CHAR, STRING|BOOLEAN|
 |**\ident**|инфиксный вызов|низкий|любой тип|любой тип|любой тип|
-|**IS**|проверка типа|низкий|ANY|идентификатор типа, ATOM|TRILEAN|
+|**IS**|проверка типа|низкий|ANY, PTR|идентификатор типа, ATOM|TRILEAN|
