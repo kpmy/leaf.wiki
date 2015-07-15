@@ -24,7 +24,7 @@ INIT
 PROCESS
 	res <- IF n = 0 THEN x END
 	x <- IF n # 0 THEN x*n ELSE 1 END
-	n <- n - 1
+	n <- IF n # 0 THEN n - 1 END
 END Fact
 
 UNIT Top
